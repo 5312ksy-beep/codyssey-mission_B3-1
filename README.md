@@ -12,7 +12,7 @@ AWS 서울 리전(`ap-northeast-2`)의 Public Subnet에 만든 `codyssey-web` EC
 | 브라우저 증빙 | [주소창과 웹페이지 스크린샷](docs/evidence/01-external-home.png) |
 | 내부 및 외부 HTTP 검증 | EC2 내부 `/` 200, EC2 HTTPS 아웃바운드 200, 외부 `/` 200, 외부 `/health` 200 및 `OK` |
 | 아키텍처 | [AWS 아키텍처 다이어그램](docs/architecture.png) |
-| 트러블슈팅 | [SSH 타임아웃과 키 파일 권한 해결 기록](docs/troubleshooting.md) |
+| 트러블슈팅 | [SSH 연결 타임아웃 해결 기록](docs/troubleshooting.md) |
 | 리소스 정리 | [정리 체크리스트](docs/cleanup-checklist.md) · 콘솔 종료 및 삭제 확인 대기 |
 
 2026-12-03에 위 주소로 접속했다. 자동 할당 공인 IP는 인스턴스 재시작 시 바뀔 수 있으며, 제출 주소는 검증 당시의 기록이다. [AWS EC2 중지 및 시작](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
