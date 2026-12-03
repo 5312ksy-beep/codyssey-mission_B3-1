@@ -17,7 +17,7 @@ AWS 서울 리전(`ap-northeast-2`)의 Public Subnet에 만든 `codyssey-web` EC
 
 2026-12-03에 위 주소로 접속했다. 자동 할당 공인 IP는 인스턴스 재시작 시 바뀔 수 있으며, 제출 주소는 검증 당시의 기록이다. [AWS EC2 중지 및 시작](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Stop_Start.html)
 
-![AWS 서울 리전에서 IGW와 Public Subnet을 거쳐 EC2의 Nginx에 도달하는 흐름](docs/architecture.png)
+![AWS 서울 리전의 아키텍처. 공개 HTTP 80은 EC2의 Nginx로, 학습자 공인 IPv4 한 개에 허용된 관리용 SSH 22는 EC2의 Linux 터미널로 연결된다.](docs/architecture.png)
 
 ## 실제 구성
 
